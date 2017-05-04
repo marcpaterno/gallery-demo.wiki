@@ -2,11 +2,10 @@ Welcome to the gallery-demo wiki!
 
 # Where to look for information about `gallery`
 
-Instructions for getting started with `gallery` are available at the [gallery-demo](http://github.com/marcpaterno/gallery-demo) site. More information about `gallery` is available at [the gallery page on the _art_ home page)[http://art.fnal.gov/gallery]. 
+Instructions for getting started with `gallery` are available at the [gallery-demo](http://github.com/marcpaterno/gallery-demo) site. More information about `gallery` is available at [the gallery page on the _art_ home page](http://art.fnal.gov/gallery).
 
 # Getting help
 
 * Frequently asked questions.
 * The [art-users](mailto:art_users@fnal.gov) is a good place to send questions about `gallery`.
 * There is a bug tracker for `gallery` at [the gallery project Redmine site](https://cdcvs.fnal.gov/redmine/projects/gallery/issues).
-
