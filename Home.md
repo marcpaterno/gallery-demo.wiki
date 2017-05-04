@@ -7,5 +7,5 @@ Instructions for getting started with `gallery` are available at the [gallery-de
 # Getting help
 
 * Frequently asked questions.
-* The [art-users](mailto:art_users@fnal.gov) is a good place to send questions about `gallery`.
+* The [art-users](mailto:art_users@fnal.gov) mailing list is a good place to send questions about `gallery`.
 * There is a bug tracker for `gallery` at [the gallery project Redmine site](https://cdcvs.fnal.gov/redmine/projects/gallery/issues).
