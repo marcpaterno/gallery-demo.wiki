@@ -4,4 +4,8 @@
 ```
 ERROR: Version conflict -- dependency tree requires versions conflicting with current setup of product dunetpc: version v06_34_00 vs v06_33_00_01
 ```
-This is the UPS `setup` command detecting that you already have a version
+This is the UPS `setup` command detecting that you already have a version of the named product (in the example, `dunetpc`) active. The second version number (here, `v06_33_00_01`) is the currently-active version. The first version number is the version you have tried to `setup`, and for which the `setup` failed.
+
+Note that the reported conflict might be for a package deep in the chain of product dependencies. The UPS `setup` command, as used for `gallery` and related products, is being used to help prevent incompatiblities that can lead to very-difficult-to-diagnose errors at compile-, link-, or run-time, so the checking is done for all products being used.
+
+A possible solution to this problem is to use `unsetup_all` to de-activate all the UPS products you have currently active, followed by the `source demo-setup` to set up the environment used in the demo.
